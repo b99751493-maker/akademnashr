@@ -1,0 +1,89 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, sans-serif; /* Apple shrifti */
+}
+
+body {
+    background: #0b0f19; /* Noodatiy to'q nordon fon */
+    color: #f3f4f6;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px 20px;
+    min-height: 100vh;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+/* Sarlavha gradienti */
+header h1 {
+    font-size: 3rem;
+    background: linear-gradient(to right, #00f2fe, #4facfe);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 5px;
+}
+
+header p {
+    color: #86868b;
+    font-size: 1.1rem;
+}
+
+main {
+    width: 100%;
+    max-width: 500px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+
+.card {
+    background: #111827;
+    padding: 30px;
+    border-radius: 24px; 
+    border: 1px solid rgba(255, 255, 255, 0.03);
+    
+
+    transition: transform 0.5s cubic-bezier(0.25, 1, 0.5, 1), box-shadow 0.5s ease;
+}
+
+.card h2 {
+    font-size: 1.5rem;
+    color: #ffffff;
+    margin-bottom: 12px;
+}
+
+
+.card p {
+    color: #86868b; 
+    font-size: 1.1rem;
+    line-height: 1.6;
+    display: inline-block; 
+    
+ 
+    transform-origin: left center; 
+    
+
+    transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1), color 0.3s ease, letter-spacing 0.4s ease;
+}
+
+
+.card p:hover {
+    color: #ffffff; 
+    transform: scale(1.05); 
+    letter-spacing: 0.3px; 
+    text-shadow: 0 0 15px rgba(255, 255, 255, 0.15); 
+}
+
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(0, 242, 254, 0.05);
+}
